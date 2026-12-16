@@ -1,0 +1,9 @@
+.DS_Store
+assets/.DS_Store
+*.docx
+*.pdf
+report_images/
+Lab 2_*.jpg
+Fabricated Specimen.jpeg
+Probing.jpeg
+Sputtering.png
